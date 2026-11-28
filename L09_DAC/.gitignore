@@ -1,0 +1,16 @@
+# Katalogi budowania (pliki wynikowe .elf, .bin, .hex, .o, .d)
+Debug/
+Release/
+build/
+
+# Metadane i lokalne ustawienia Eclipse / STM32CubeIDE
+.metadata/
+.settings/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# Pliki launchera i debuggera (często zawierają lokalne ścieżki do ST-Linka/OpenOCD)
+*.launch
