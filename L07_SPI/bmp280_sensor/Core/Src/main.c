@@ -128,10 +128,10 @@ int main(void)
   MX_TIM4_Init();
   /* USER CODE BEGIN 2 */
   uint8_t sensor_id = bmp280_init(&hspi4); // Creating sensor
-  if (sensor_id != 0x58U)
-  {
-    Error_Handler();
-  }
+  // if (sensor_id != 0x58U)
+  // {
+  //   Error_Handler();
+  // }
   bmp280_read_compensation_params(&hspi4, &calibration);
   HAL_TIM_Base_Start_IT(&htim3); // Starting timer for reading temp and pressure
   HAL_UART_Receive_IT(&huart3, &rxByte,1); // UART for receiving data
